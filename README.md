@@ -1,5 +1,7 @@
 # CD #3: Richeldingen
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/richeldingen/).
+
 Richel Bilderbeek's third CD, and his second solo album. 
 It features a better -but still not perfect- recording as
 well. The numbers are put on it alphabetically as the person who burned
